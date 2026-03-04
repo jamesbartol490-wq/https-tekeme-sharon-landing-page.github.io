@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tekeme Sharon Landing Page</title>
+    <style>
+        /* Inline CSS */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: #007BFF;
+            color: white;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        header p.site-link {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #e0f0ff;
+        }
+        section {
+            text-align: center;
+            margin: 50px 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        button {
+            padding: 12px 25px;
+            background: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: #0056b3;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #f1f1f1;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Hero Section -->
+    <header>
+        <h1>Tekeme Sharon Landing Page</h1>
+        <p class="site-link">https://tekeme-sharon-landing-page</p>
+        <p>Building quality web solutions that connect people and ideas</p>
+        <p>Our mission is to create simple and effective landing pages for businesses and personal projects.</p>
+    </header>
+
+    <!-- About Section -->
+    <section>
+        <h2>About Tekeme Sharon</h2>
+        <p>Tekeme Sharon is a web development initiative focused on creating modern, clean, and responsive landing pages. 
+        We specialize in helping individuals and small businesses showcase their ideas online.</p>
+        <p>Our landing pages are designed to be user-friendly, visually appealing, and fully responsive on all devices.</p>
+    </section>
+
+    <!-- Features / Why Choose Us -->
+    <section>
+        <h2>Why Choose Us</h2>
+        <ul>
+            <li>✅ Clean and professional design</li>
+            <li>✅ Easy to deploy on platforms like Netlify or GitHub Pages</li>
+            <li>✅ Responsive for mobile and desktop</li>
+            <li>✅ Simple code structure for easy editing</li>
+        </ul>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section>
+        <h2>Get Started</h2>
+        <p>If you want a professional landing page that represents your ideas or business, start your project with us today!</p>
+        <button>Contact Us</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Tekeme Sharon. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
